@@ -71,7 +71,7 @@ WEECTL=$WEEWX_REPO/bin/weectl
 ### Download MQTTSubscribe
 
 ```
-wget -P $DOWNLOAD_DIR https://github.com/bellrichm/WeeWX-MQTTSubscribe/archive/vX.Y.Z.tar.gz
+wget -P $DOWNLOAD_DIR https://github.com/weewx-mqtt/subscribe/archive/vX.Y.Z.tar.gz
 ```
 
 ### Install and Configure MQTTSubscribe
@@ -113,7 +113,7 @@ MQTTSubscribe_install_type=SERVICE $WEECTL extension install $DOWNLOAD_DIR/vX.Y.
 In either case, **edit the [MQTTSubscribeDriver] or [MQTTSubscribeService] stanza as required**.
 At the very least the [\[topics\]] stanza must be configured to the topics to subscribe to.
 Other settings such as host and port may need to be changed.
-See, [configuring MQTTSubscribe](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Configuring).
+See, [configuring MQTTSubscribe](https://github.com/weewx-mqtt/subscribe/wiki/Configuring).
 
 For example,
 
@@ -153,7 +153,7 @@ DOWNLOAD_DIR=/tmp
 ### Download MQTTSubscribe
 
 ```
-wget -P $DOWNLOAD_DIR https://github.com/bellrichm/WeeWX-MQTTSubscribe/archive/vX.Y.Z.tar.gz
+wget -P $DOWNLOAD_DIR https://github.com/weewx-mqtt/subscribe/archive/vX.Y.Z.tar.gz
 ```
 
 ### Install and Configure MQTTSubscribe
@@ -195,7 +195,7 @@ MQTTSubscribe_install_type=SERVICE $BIN_ROOT/wee_extension --install=$DOWNLOAD_D
 In either case, **edit the [MQTTSubscribeDriver] or [MQTTSubscribeService] stanza as required**.
 At the very least the [\[topics\]] stanza must be configured to the topics to subscribe to.
 Other settings such as host and port may need to be changed.
-See, [configuring MQTTSubscribe](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Configuring).
+See, [configuring MQTTSubscribe](https://github.com/weewx-mqtt/subscribe/wiki/Configuring).
 
 For example,
 

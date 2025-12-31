@@ -4,7 +4,7 @@ When a version upgrade requires specific steps, it will be documented below.
 
 ## Upgrading to v3+ from v2
 
-The release can be found [here](https://github.com/bellrichm/WeeWX-MQTTSubscribe/releases/tag/v3.0.0)
+The release can be found [here](https://github.com/weewx-mqtt/subscribe/releases/tag/v3.0.0)
 
 ### Breaking Changes
 
@@ -17,12 +17,12 @@ The default behavior is to log any errors and continue, allowing WeeWX to startu
 Ideally errors would stop WeeWX from starting. 
 But to make V3 more backward compatible, it was decided to just log the errors by default.
 Note, some of these errors were silently ignored in previous versions.
-Note, new installs will have the [stop_on_validation_errors=true](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Common-Options#stop_on_validation_errors)
+Note, new installs will have the [stop_on_validation_errors=true](https://github.com/weewx-mqtt/subscribe/wiki/Common-Options#stop_on_validation_errors)
 
 ### Upgrade Steps
 
-While one could use [weectl](http://www.weewx.com/docs/5.0/utilities/weectl-extension/) (or even just copy the new MQTTSubscribe.py), it is recommended that these [steps](https://github.com/bellrichm/WeeWX-MQTTSubscribe?tab=readme-ov-file#updating-mqttsubscribe) be followed.
-Following the steps include running MQTTSubscribe in [configuration mode](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Configurator-Mode) to [validate](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Configurator-Mode#--validate) the configuration prior to restarting WeeWX.
-If any errors are found, they can be corrected or [stop_on_validation_errors](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Common-Options#stop_on_validation_errors--true) can be set to `false`.
+While one could use [weectl](http://www.weewx.com/docs/5.0/utilities/weectl-extension/) (or even just copy the new MQTTSubscribe.py), it is recommended that these [steps](https://github.com/weewx-mqtt/subscribe?tab=readme-ov-file#updating-mqttsubscribe) be followed.
+Following the steps include running MQTTSubscribe in [configuration mode](https://github.com/weewx-mqtt/subscribe/wiki/Configurator-Mode) to [validate](https://github.com/weewx-mqtt/subscribe/wiki/Configurator-Mode#--validate) the configuration prior to restarting WeeWX.
+If any errors are found, they can be corrected or [stop_on_validation_errors](https://github.com/weewx-mqtt/subscribe/wiki/Common-Options#stop_on_validation_errors--true) can be set to `false`.
 
 

@@ -1,13 +1,13 @@
 # Debugging
 
-It is highly recommended that when debugging, MQTTSubscribe is run in [simulator mode](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Simulator-mode).
+It is highly recommended that when debugging, MQTTSubscribe is run in [simulator mode](https://github.com/weewx-mqtt/subscribe/wiki/Simulator-mode).
 This has the following advantages.
 
 - It does not impact a running WeeWX installation.
 - It is easy to increase logging to the `debug` level.
 - Logging can easily be redirected to a different location.
 
-After [initializing MQTTSubscribes context](https://github.com/bellrichm/WeeWX-MQTTSubscribe?tab=readme-ov-file#initialize-mqttsubscribes-runtime),
+After [initializing MQTTSubscribes context](https://github.com/weewx-mqtt/subscribe?tab=readme-ov-file#initialize-mqttsubscribes-runtime),
 the invocation would look something like this.
 
 ```
@@ -15,8 +15,8 @@ python3 $USER_ROOT/MQTTSubscribe.py simulate $RUN_MODE --conf mqttsubscribe.temp
 ```
 
 Below is information that one can use to debugging.
-But, feel free to [open an issue](https://github.com/bellrichm/WeeWX-MQTTSubscribe/issues/new),
-[start a discussion in github](https://github.com/bellrichm/WeeWX-MQTTSubscribe/discussions/new),
+But, feel free to [open an issue](https://github.com/weewx-mqtt/subscribe/issues/new),
+[start a discussion in github](https://github.com/weewx-mqtt/subscribe/discussions/new),
 or [post on WeeWX google group](https://groups.google.com/g/weewx-user).
 
 ## MQTTSubscribeDriver
@@ -48,13 +48,13 @@ MQTTSubscribeDriver primary thread
 Most of the information logged for this processing will not be ueful to the average use of MQTTSubscribe.
 But this information can be **very** useful to the developers of MQTTSubscribe.
 Information related to configuring the MQTT connection is logged and should be reviewed for correctness.
-Example of information logged is [here](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Understanding-the-log#mqtt-parameters).
+Example of information logged is [here](https://github.com/weewx-mqtt/subscribe/wiki/Understanding-the-log#mqtt-parameters).
 
 ### Initialize MQTT
 
 This has information about establishing the MQTT connection and subscriptions.
 It should be reviewed to ensure the connection was established and the expected topics were subscribed to.
-Example of information logged is [here](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Understanding-the-log#mqtt-initialization)
+Example of information logged is [here](https://github.com/weewx-mqtt/subscribe/wiki/Understanding-the-log#mqtt-initialization)
 
 ### MQTTSubscribeDriver secondary thread processing
 
@@ -63,7 +63,7 @@ Searching on`MessageCallbackProvider data-> incoming`, will display the raw data
 It should be reviewed to ensure the expected data is being received.
 Searching on `TopicManager data-> incoming`, will display the data after the configured transformations have happened.
 It is the data that will be in the WeeWX loop packet.
-Example of information logged is [here](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Understanding-the-log#mqttsubscribedriver-secondary-thread-processing)
+Example of information logged is [here](https://github.com/weewx-mqtt/subscribe/wiki/Understanding-the-log#mqttsubscribedriver-secondary-thread-processing)
 
 ### MQTTSubscribeDriver primary thread
 
@@ -75,7 +75,7 @@ Searching on `data-> final loop packet is` is the data that is 'sent' to WeeWx.
 If this data is correct, any problems are most likely not with WeeWX.
 Otherwise, it is most likely a MQTTSubscribe problem and rhe previous processing logs need to be looked at closer.
 It might even be necessary to set `debug = 2` and generate new logs.
-Example of information logged is [here](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Understanding-the-log#mqttsubscribedriver-primary-thread-processing)
+Example of information logged is [here](https://github.com/weewx-mqtt/subscribe/wiki/Understanding-the-log#mqttsubscribedriver-primary-thread-processing)
 
 ## MQTTSubscribeService
 
@@ -106,7 +106,7 @@ Searching on`MessageCallbackProvider data-> incoming`, will display the raw data
 It should be reviewed to ensure the expected data is being received.
 Searching on `TopicManager data-> incoming`, will display the data after the configured transformations have happened.
 If necessary, this data will be 'accumulated' in the primary thread.
-Example of information logged is [here](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Understanding-the-log#mqttsubscribeservice-secondary-thread-processing)
+Example of information logged is [here](https://github.com/weewx-mqtt/subscribe/wiki/Understanding-the-log#mqttsubscribeservice-secondary-thread-processing)
 
 ### MQTTSubscribeService  primary thread
 
@@ -120,4 +120,4 @@ Searching on `data-> final loop packet is` is the data that is 'sent' to WeeWx.
 If this data is correct, any problems are most likely not with WeeWX.
 Otherwise, it is most likely a MQTTSubscribe problem and rhe previous processing logs need to be looked at closer.
 It might even be necessary to set `debug = 2` and generate new logs.
-Example of information logged is [here](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Understanding-the-log#mqttsubscribeservice-primary-thread-processing)
+Example of information logged is [here](https://github.com/weewx-mqtt/subscribe/wiki/Understanding-the-log#mqttsubscribeservice-primary-thread-processing)

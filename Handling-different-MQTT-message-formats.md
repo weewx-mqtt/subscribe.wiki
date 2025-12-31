@@ -6,8 +6,8 @@ Keyword - each MQTT message has a set of observations in the form of ```name1=va
 JSON - each MQTT message has a JSON formatted set of observations.  
 
 If a different payload format is needed, MQTTSubscribe can easily be extended to handle it.
-An example that parses XML can be found in [ExampleMessageCallbackProvider.py](https://github.com/bellrichm/WeeWX-MQTTSubscribe/blob/master/bin/user/ExampleMessageCallbackProvider.py)
-and some unit tests for it are in [test_ExamoleMessageCallbackProvider.py](https://github.com/bellrichm/WeeWX-MQTTSubscribe/blob/master/bin/user/tests/unit/test_ExampleCallbackProvider.py)
+An example that parses XML can be found in [ExampleMessageCallbackProvider.py](https://github.com/weewx-mqtt/subscribe/blob/master/bin/user/ExampleMessageCallbackProvider.py)
+and some unit tests for it are in [test_ExamoleMessageCallbackProvider.py](https://github.com/weewx-mqtt/subscribe/blob/master/bin/user/tests/unit/test_ExampleCallbackProvider.py)
 
 First, looking at the weewx configuration file. The option, message_callback_provider, is set to the name of the class that will handle the MQTT message.
 For this example it would look like this.

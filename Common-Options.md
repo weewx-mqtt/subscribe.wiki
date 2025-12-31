@@ -93,7 +93,7 @@ Set to `true` if the field should be ignored. The default is `false`.
 
 ### The `[[[[message]]]]` sections
 
-Overrides the [`[[topics]] [[[message]]]`](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Common-Options#message) settings for this specific topic.
+Overrides the [`[[topics]] [[[message]]]`](https://github.com/weewx-mqtt/subscribe/wiki/Common-Options#message) settings for this specific topic.
 
 ### The `[[[[field-name]]]]` sections
 
@@ -126,8 +126,8 @@ Set to `true` if the incoming cumulative value can wrap around (yearly rain for 
 
 ## Additional information
 
-- Information on configuring the less common options can be found [here](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Configuring-additional-options).
-- Complete examples for [json](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/json-example),
-[keyword](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/keyword-example),
-and [individual](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/individual-example) payloads.
-- An in depth explaination of date/time 'filtering' is [here](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Date-Time-processing).
+- Information on configuring the less common options can be found [here](https://github.com/weewx-mqtt/subscribe/wiki/Configuring-additional-options).
+- Complete examples for [json](https://github.com/weewx-mqtt/subscribe/wiki/json-example),
+[keyword](https://github.com/weewx-mqtt/subscribe/wiki/keyword-example),
+and [individual](https://github.com/weewx-mqtt/subscribe/wiki/individual-example) payloads.
+- An in depth explaination of date/time 'filtering' is [here](https://github.com/weewx-mqtt/subscribe/wiki/Date-Time-processing).

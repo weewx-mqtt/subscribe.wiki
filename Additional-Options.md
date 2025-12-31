@@ -263,4 +263,4 @@ Each subsection 'names' the element in the array.
 
 ##### For each `[[[[SubFieldname]]]`
 
-Each subfield can be configured like a [field](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Configuring#the-field-name-sections) in the json.
+Each subfield can be configured like a [field](https://github.com/weewx-mqtt/subscribe/wiki/Configuring#the-field-name-sections) in the json.

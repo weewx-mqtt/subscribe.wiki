@@ -23,11 +23,11 @@ First up is to ensure that you can subscribe to the MQTT topics independent of W
 
         The advantage of using mosquitto_sub, it is a widely used utility and therefore a lot of information can be found on the web.
 
-    2. [MQTTSubscribe Simulator](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/MQTTSubscribe-Simulator-mode)
+    2. [MQTTSubscribe Simulator](https://github.com/weewx-mqtt/subscribe/wiki/MQTTSubscribe-Simulator-mode)
 
         The advantage of using MQTTSubscribe Simulator is that it can be used to also test the MQTTSubscribe section of the WeeWX configuration.
 
-        This does require MQTTSubscribe to be [installed](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki#installing-mqttsubscribe) and [configured](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki#installing-mqttsubscribe).
+        This does require MQTTSubscribe to be [installed](https://github.com/weewx-mqtt/subscribe/wiki#installing-mqttsubscribe) and [configured](https://github.com/weewx-mqtt/subscribe/wiki#installing-mqttsubscribe).
 
 3. Determine the MQTT message 'type'.
 
@@ -93,18 +93,18 @@ Until additional configuration updates are made, neither of these will run when 
 This allows one to install MQTTSubscribe and not 'break' an existing WeeWX installation.
 This allows the running MQTTSubscribe in simulation mode to debug prior to running it under WeeWX.
 
-To install version 3.x with WeeWX 5.x see, [Installing and updating version 3.x with WeeWX 5.x](https://github.com/bellrichm/WeeWX-MQTTSubscribe/blob/master/README.md#initial-installation).
+To install version 3.x with WeeWX 5.x see, [Installing and updating version 3.x with WeeWX 5.x](https://github.com/weewx-mqtt/subscribe/blob/master/README.md#initial-installation).
 
 To install version 3.x with WeeWX 4.x see,
-[Installing and updating version 3.x with WeeWX 4.x](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Installing-and-updating-version-3.x--with-WeeWX-4.x).
+[Installing and updating version 3.x with WeeWX 4.x](https://github.com/weewx-mqtt/subscribe/wiki/Installing-and-updating-version-3.x--with-WeeWX-4.x).
 
 To install version 2.x and prior see,
-[Installing and Updating Version 2.X and Earlier](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Installing-and-updating-version-2.x-and-earlier).
+[Installing and Updating Version 2.X and Earlier](https://github.com/weewx-mqtt/subscribe/wiki/Installing-and-updating-version-2.x-and-earlier).
 
 ## Configuring MQTTSubscribe
 
 It is highly recommended that these
-[steps](https://github.com/bellrichm/WeeWX-MQTTSubscribe/blob/master/README.md#configure-mqttsubscribe) are used to configure MQTTSubscribe.
+[steps](https://github.com/weewx-mqtt/subscribe/blob/master/README.md#configure-mqttsubscribe) are used to configure MQTTSubscribe.
 Following these steps configures MQTTSubscribe and tests the configuration without impacting an existing WeeWX installation.
 
 ## Running MQTTSubscribe with WeeWX
@@ -112,10 +112,10 @@ Following these steps configures MQTTSubscribe and tests the configuration witho
 If running as a driver follow [these instructions]($WEECTL station reconfigure --driver=user.MQTTSubscribe --no-prompt)
 to set the driver to `MQTTSubscribe`.
 
-If running as a service, follow [these](https://github.com/bellrichm/WeeWX-MQTTSubscribe#if-running-as-a-service-enable-it) to enable it.
+If running as a service, follow [these](https://github.com/weewx-mqtt/subscribe#if-running-as-a-service-enable-it) to enable it.
 
-Then update WeeWX's configuration via [these instructions](https://github.com/bellrichm/WeeWX-MQTTSubscribe#update-weewx-with-mqttsubscribes-configuration).
+Then update WeeWX's configuration via [these instructions](https://github.com/weewx-mqtt/subscribe#update-weewx-with-mqttsubscribes-configuration).
 
 ## Debugging
 
-See, [debugging](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Debugging).
+See, [debugging](https://github.com/weewx-mqtt/subscribe/wiki/Debugging).

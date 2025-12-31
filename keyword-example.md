@@ -24,9 +24,9 @@ The message would look something like this.
 The configuration below accomplishes this.
 This example leverages MQTTSubscribe's default values.
 To see a more complete template see,
-[https://github.com/bellrichm/WeeWX-MQTTSubscribe/blob/master/mqttsubscribe.example.conf](https://github.com/bellrichm/WeeWX-MQTTSubscribe/blob/master/mqttsubscribe.example.conf).
+[https://github.com/weewx-mqtt/subscribe/blob/master/mqttsubscribe.example.conf](https://github.com/weewx-mqtt/subscribe/blob/master/mqttsubscribe.example.conf).
 
-[Common options](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Common-Options)
+[Common options](https://github.com/weewx-mqtt/subscribe/wiki/Common-Options)
 is a reference of the most common options.
 
 ```
