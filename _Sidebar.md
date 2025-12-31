@@ -4,7 +4,7 @@
 <details open>
 <summary><a href="https://github.com/weewx-mqtt/subscribe/wiki/Home">Getting Started</a></summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;[Prerequisites](https://github.com/weewx-mqtt/subscribe/wiki/Getting-started#prerequisites)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Prerequisites](https://github.com/weewx-mqtt/subscribe/wiki#prerequisites)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Required MQTT information](https://github.com/weewx-mqtt/subscribe/wiki#required-mqtt-information)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Required WeeWX information](https://github.com/weewx-mqtt/subscribe/wiki#required-weewx-information)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Installing MQTTSubscribe](https://github.com/weewx-mqtt/subscribe/wiki#installing-mqttsubscribe)<br>
